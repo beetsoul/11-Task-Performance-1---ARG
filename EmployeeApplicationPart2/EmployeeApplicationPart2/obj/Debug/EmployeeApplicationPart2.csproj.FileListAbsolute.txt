@@ -1,0 +1,10 @@
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\obj\Debug\EmployeeApplicationPart2.csproj.AssemblyReference.cache
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\obj\Debug\EmployeeApplicationPart2.frmComputeSalary.resources
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\obj\Debug\EmployeeApplicationPart2.Properties.Resources.resources
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\obj\Debug\EmployeeApplicationPart2.csproj.GenerateResource.cache
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\obj\Debug\EmployeeApplicationPart2.csproj.CoreCompileInputs.cache
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\bin\Debug\EmployeeApplicationPart2.exe.config
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\bin\Debug\EmployeeApplicationPart2.exe
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\bin\Debug\EmployeeApplicationPart2.pdb
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\obj\Debug\EmployeeApplicationPart2.exe
+C:\Users\meneses.306151\source\repos\EmployeeApplicationPart2\EmployeeApplicationPart2\obj\Debug\EmployeeApplicationPart2.pdb
